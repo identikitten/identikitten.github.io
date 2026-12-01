@@ -1,6 +1,10 @@
 {
   "blocks": [
     {
+      "type": "image",
+      "src": "images/talkie-1930-n7199-death.png"
+    },
+    {
       "type": "quote",
       "text": "\"If the spirit does not become an image, it will be annihilated along with the world\" - Simon Magnus"
     },
