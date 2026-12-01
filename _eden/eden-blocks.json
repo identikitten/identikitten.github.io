@@ -1,6 +1,15 @@
 {
   "blocks": [
     {
+      "type": "big_link",
+      "url": "https://www.nts.live/shows/open-hand-real-flames/episodes/open-hand-real-flames-2nd-july-2025",
+      "text": "Open Hand Real Flames - Theremin special"
+    },
+    {
+      "type": "image",
+      "src": "images/img_3290.jpeg"
+    },
+    {
       "type": "h5",
       "text": "𓆰 22 de noviembre: Sacristía nocturna, pétalos blancos y esta ensoñación, suspiro hacia los árboles negros por la noche, estamos de acuerdo, ahora somos amigas, ahora mi sombra se alarga y la veo con placer, una segunda figura que se sabe plana, atada a un cuerpo animado tan vulnerable que es risible, el significado que le asignamos a la vida, cuando es tan fácil perderla, la sombra lo sabe, tiene ese peso de lo ingrávido, lo imposible, las palabras aún no se van de mí, aunque la vorágine de ruido quiera abaratarlas, deshacerlas, como buche en la boca, disolverlas hasta volverlas un silbido, una noche en el hotel de la Escandón viendo El lugar sin límites, mis intentos de darle coherencia a algo que no lo necesita son los mismos intentos de darle coherencia al cuerpo antes de la muerte."
     },
