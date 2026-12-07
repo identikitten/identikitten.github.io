@@ -2,6 +2,11 @@
   "blocks": [
     {
       "type": "big_link",
+      "url": "https://lightintheattic.bandcamp.com/track/the-great-hen-yuan-river-remastered-2024",
+      "text": "Cukor Bila Smert' - The Great Hen-Yuan' River"
+    },
+    {
+      "type": "big_link",
       "url": "https://www.nts.live/shows/open-hand-real-flames/episodes/open-hand-real-flames-2nd-july-2025",
       "text": "Open Hand Real Flames - Theremin special"
     },
